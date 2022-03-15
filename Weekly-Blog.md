@@ -1,16 +1,16 @@
 # Weekly Project Blog
 _A weekly blog about my progress, my project, or something interesting I learned related to open source during my class explorations_
 
-#3/14/2022
+## 3/14/2022
 We have prepared for our interim report and the team is working on items like the community guidelines and README for the repository. We are also discussing the roles each group member will have within the project.
 
-##3/7/2022
+## 3/7/2022
 I have started to familiarize myself with React since I haven't used it before. I have watched some tutorials and read through some resources so that I can begin contributing to the project in the near future.
 
-##2/28/2022
+## 2/28/2022
 
 Since last week, we have done some research surrounding what databases would be best to use alongside React. The group has decided to use MongoDB as well as SQLite. 
 
-##2/21/2022
+## 2/21/2022
 
 I'm excited to begin working on our group project, [RoomMate](https://github.com/abagramian/RoomMate). We have decided to use the React Javascript library in our project. Additionally, we have come up with a semester plan as well as milestones we will aim to achieve throughout the remaining weeks.
