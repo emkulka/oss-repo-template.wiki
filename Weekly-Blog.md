@@ -1,4 +1,3 @@
-# Weekly Project Blog
 _A weekly blog about my progress, my project, or something interesting I learned related to open source during my class explorations_
 
 ## 3/14/2022
