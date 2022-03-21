@@ -1,5 +1,8 @@
 _A weekly blog about my progress, my project, or something interesting I learned related to open source during my class explorations_
 
+## 3/21/2022
+I have added some issues to the project repository, as well as incorporating our milestones from the project proposal so that we can assign issues to a specific milestone as we continue to work on the project. I also committed the Code of Conduct that the group will be using - the Contributor Covenant. 
+
 ## 3/14/2022
 We have prepared for our interim report and the team is working on items like the community guidelines and README for the repository. We are also discussing the roles each group member will have within the project.
 
