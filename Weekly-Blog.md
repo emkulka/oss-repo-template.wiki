@@ -6,7 +6,7 @@ I have added some issues to the project repository, as well as incorporating our
 ## 3/14/2022
 We have prepared for our interim report and the team is working on items like the community guidelines and README for the repository. We are also discussing the roles each group member will have within the project.
 
-## 3/7/2022
+## 3/07/2022
 I have started to familiarize myself with React since I haven't used it before. I have watched some tutorials and read through some resources so that I can begin contributing to the project in the near future.
 
 ## 2/28/2022
