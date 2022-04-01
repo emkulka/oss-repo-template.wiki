@@ -1,5 +1,8 @@
 _A weekly blog about my progress, my project, or something interesting I learned related to open source during my class explorations_
 
+## 03/28/2022
+I have been assigned to research and document the type of database tables to be used in our project. Since we plan to use SQLite for the project, I have begun some research on SQLite to familiarize myself with it. I am also working on documentation for the tables and how they will be linked.
+
 ## 03/21/2022
 I have added some issues to the project repository, as well as incorporating our milestones from the project proposal so that we can assign issues to a specific milestone as we continue to work on the project. I also committed the Code of Conduct that the group will be using - the Contributor Covenant. 
 
