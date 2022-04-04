@@ -1,5 +1,22 @@
 _A weekly blog about my progress, my project, or something interesting I learned related to open source during my class explorations_
 
+## 04/04/2022
+The popular NPM package, _node-ipc_, has recently been updated to protest Russia's invasion of Ukraine (a summary of this can be found [here](https://thehackernews.com/2022/03/popular-npm-package-updated-to-wipe.html)). With these alterations, users with IP addresses in Russia or Belarus were targeted and the contents of arbitrary files were wiped. 
+
+This instance of "protestware" brings up two main concerns: 
+
+**1. how do the dependencies in your code affect its security?**
+    
+It is clear from this situation that dependencies are not guaranteed to be secure. When incorporating dependencies into your project, it is important to weigh the benefits against the potential risks of using the dependency. If a breach in your code's security could majorly impact the project, or others' personal/sensitive information could be compromised, etc., it might be smarter to decide against using dependencies.
+
+**2. is open source the right place to be protesting?**
+    
+Using open source code as a means to protest could potentially undermine the trust between users and developers. It goes without saying that what's happening in Ukraine is extremely serious and this war should not continue, but introducing malicious code into an open source project to make a statement has the potential to harm users (in this case, not just those in Russia or Belarus too). The fact that a nation is leading a war does not mean that every citizen of that nation aligns with these goals/ideologies. Any of these individuals that attempt to utilize the _node-ipc_ library in their code are being punished for something they personally didn't do, and also cannot control. 
+
+Furthermore, what about users outside of Russia or Belarus who use IP-spoofing (for non-illegal/non-malicious purposes)? If their spoofed IP address seems to point to either of these target areas, they could be mistakenly attacked by this modification to _node-ipc_. 
+
+Open source projects cannot succeed without trust existing between the users and the developers. When a developer decides to implement "protestware", it jeopardizes this trust, and therefore the success of the project is jeopardized as well.
+
 ## 03/28/2022
 I have been assigned to research and document the type of database tables to be used in our project. Since we plan to use SQLite for the project, I have begun some research on SQLite to familiarize myself with it. I am also working on documentation for the tables and how they will be linked.
 
