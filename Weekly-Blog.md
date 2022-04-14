@@ -1,5 +1,10 @@
 _A weekly blog about my progress, my project, or something interesting I learned related to open source during my class explorations_
 
+## 04/11/2022
+This week I worked on documentation for our project database. I created a data model with tables that would be included in the database and descriptions of each of the tables' functions.
+
+Unrelated to the project, but related to class: In an interview this week I was asked about CI, and thanks to the lecture and lab we had on CI/CD I was able to discuss this topic well with the interviewer. Hooray for learning!
+
 ## 04/04/2022
 The popular NPM package, _node-ipc_, has recently been updated to protest Russia's invasion of Ukraine (a summary of this can be found [here](https://thehackernews.com/2022/03/popular-npm-package-updated-to-wipe.html)). With these alterations, users with IP addresses in Russia or Belarus were targeted and the contents of arbitrary files were wiped. 
 
