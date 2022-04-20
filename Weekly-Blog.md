@@ -1,5 +1,8 @@
 _A weekly blog about my progress, my project, or something interesting I learned related to open source during my class explorations_
 
+## 04/18/2022
+As a group, we have decided to move from using SQLite to Firebase to house the database for our project. It was my job this week to learn about Firebase and create a database (which I have done successfully). We plan to integrate the database into our project in the near future (Firebase is designed to allow for easy integration with JavaScript apps) but for now just the database itself is set up and ready for data/users to be added.
+
 ## 04/11/2022
 This week I worked on documentation for our project database. I created a data model with tables that would be included in the database and descriptions of each of the tables' functions.
 
